@@ -45,4 +45,4 @@ Sofle AliExpress keeb, GMK+ Mac Minimalist MA keycaps (AliExpress clones), TTC B
 ![Keymap Layout](imgs/keeb.jpeg)
 
 Screens:
-![Keymap Layout](imgs/screens.jpeg)
+![Keymap Layout](imgs/screens.jpeg) 
