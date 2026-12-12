@@ -3,19 +3,15 @@ manifest:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
 
-    - name: gpeye
-      url-base: https://github.com/GPeye
-
     - name: Arawasu
       url-base: https://github.com/Arawasu
+
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
 
   projects:
     - name: zmk-sofle-eyelash-config
       url: https://github.com/Arawasu/zmk-sofle-eyelash-config
-      revision: main
-
-    - name: hammerbeam-slideshow
-      remote: Arawasu
       revision: main
 
     - name: zmk
@@ -24,7 +20,7 @@ manifest:
       import: app/west.yml
 
     - name: zmk-nice-oled
-      remote: Arawasu
+      remote: mctechnology17
       revision: main
 
   self:
