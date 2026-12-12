@@ -1,5 +1,5 @@
 manifest:
-  remotes:
+    remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
 
@@ -8,6 +8,9 @@ manifest:
 
     - name: Arawasu
       url-base: https://github.com/Arawasu
+
+    - name: m165437
+      url-base: https://github.com/M165437
 
   projects:
     - name: zmk-sofle-eyelash-config
@@ -26,6 +29,11 @@ manifest:
     - name: zmk-nice-oled
       remote: Arawasu
       revision: main
+
+    - name: nice-view-gem
+      remote: m165437
+      revision: main
+
 
   self:
     path: config
