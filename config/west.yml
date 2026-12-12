@@ -2,26 +2,19 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-
-    - name: Arawasu
-      url-base: https://github.com/Arawasu
-
-    - name: mctechnology17
-      url-base: https://github.com/mctechnology17
+    - name: savior1980
+      url-base: https://github.com/savior1980
 
   projects:
-    - name: zmk-sofle-eyelash-config
-      url: https://github.com/Arawasu/zmk-sofle-eyelash-config
-      revision: main
-
     - name: zmk
       remote: zmkfirmware
       revision: v0.3
       import: app/west.yml
 
     - name: zmk-nice-oled
-      remote: mctechnology17
+      remote: savior1980
       revision: main
 
   self:
     path: config
+
