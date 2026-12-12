@@ -1,5 +1,5 @@
 manifest:
-    remotes:
+  remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
 
@@ -33,7 +33,6 @@ manifest:
     - name: nice-view-gem
       remote: m165437
       revision: main
-
 
   self:
     path: config
